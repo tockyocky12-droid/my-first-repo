@@ -1,0 +1,31 @@
+{
+  "name": "錦江・南大隅 森林ナビ",
+  "short_name": "森林ナビ 錦江・南大隅",
+  "description": "鹿児島県 錦江町・南大隅町（森林組合 南大隅支所の管内）の森林を、地番・森林簿・国有林の地図で確認し、現場の記録を残すアプリ（個人が作成した非公式のもの）",
+  "id": "kinkominami-forest-app",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f1",
+  "theme_color": "#2f6b45",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

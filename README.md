@@ -59,3 +59,10 @@ GitHubの使い方を練習するために作りました。
 複数の市町村を1つの地図で見る版は、別のリポジトリ（kagoshima-forest）に移しました。URL：https://tockyocky12-droid.github.io/kagoshima-forest/
 
 - アプリ本体はこのリポジトリの app/ と同じものです。`python3 tools/sync_towns.py` で、隣に置いた kagoshima-forest にも写します
+
+
+## 錦江・南大隅 森林ナビ（kinko-minami フォルダ、2026-12-02〜）
+
+森林組合 南大隅支所の管内（錦江町・南大隅町）に絞った版。アプリ本体は app/ から tools/sync_towns.py で写す。地番データ・国有林は kagoshima-forest から `python3 tools/build_subset.py ../kagoshima-forest kinko-minami 46490 46491` で写す。設定は kinko-minami/config.js。
+
+https://tockyocky12-droid.github.io/my-first-repo/kinko-minami/
