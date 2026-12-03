@@ -64,10 +64,13 @@ async function build(data){
   const path=rings=>{ctx.beginPath();for(const r of rings){r.forEach(([lo,la],q)=>{const [x,y]=P(lo,la);q?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath()}};
   ctx.lineJoin='round';
   // 国有林の小班は薄い緑で塗って水色の線（地番は白い線）
-  for(const it of items){if(it.s||!it.k)continue;path(it.r);ctx.fillStyle='rgba(60,170,120,.18)';ctx.fill('evenodd');ctx.strokeStyle='rgba(125,211,252,.95)';ctx.lineWidth=Math.max(1.5,2.2*sc);ctx.stroke()}
-  for(const it of items){if(it.s||it.k)continue;path(it.r);ctx.strokeStyle='rgba(255,255,255,.85)';ctx.lineWidth=Math.max(1.2,1.6*sc);ctx.stroke()}
+  for(const it of items){if(it.s||!it.k||it.v)continue;path(it.r);ctx.fillStyle='rgba(60,170,120,.18)';ctx.fill('evenodd');ctx.strokeStyle='rgba(125,211,252,.95)';ctx.lineWidth=Math.max(1.5,2.2*sc);ctx.stroke()}
+  for(const it of items){if(it.s||it.k||it.v)continue;path(it.r);ctx.strokeStyle='rgba(255,255,255,.85)';ctx.lineWidth=Math.max(1.2,1.6*sc);ctx.stroke()}
   const sel=items.find(it=>it.s);
   if(sel){path(sel.r);ctx.fillStyle='rgba(220,30,40,.45)';ctx.fill('evenodd');ctx.strokeStyle='#ff2a2a';ctx.lineWidth=Math.max(2,4*sc);ctx.stroke()}
+  // 測量の外周（だいだい色の太い線）
+  for(const it of items){if(!it.v)continue;ctx.beginPath();it.r[0].forEach(([lo,la],q)=>{const [x,y]=P(lo,la);q?ctx.lineTo(x,y):ctx.moveTo(x,y)});if(it.c)ctx.closePath();
+    ctx.strokeStyle='#ffb020';ctx.lineWidth=Math.max(2.5,4.5*sc);ctx.stroke()}
   // 番号は写真に書き込まず、いつも正面を向く札（スプライト）にする。ここでは置き場所だけ集める
   const labels=[];const mpp=size/cv.width;                           // 写真1画素あたりのm
   const mctx=document.createElement('canvas').getContext('2d');mctx.font='700 48px sans-serif';
