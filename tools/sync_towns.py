@@ -3,8 +3,8 @@
 import shutil, re, sys, os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # 南大隅町版・肝付町版は2026-11-17に大隅版へ統合して削除（フォルダには移転の案内だけ残す）
-TOWNS={'../kagoshima-forest':{'title':'かごしま森林ナビ 大隅','short':'森林ナビ 大隅','3d':True},
-       'kinko-minami':{'title':'錦江・南大隅 森林ナビ','short':'森林ナビ 錦江・南大隅','3d':True}}  # 森林組合 南大隅支所の管内（2026-12-02〜）
+# 錦江・南大隅 森林ナビ（kinko-minami）は2026-12-08に大隅版へまとめて削除（フォルダには移転の案内だけ残す）
+TOWNS={'../kagoshima-forest':{'title':'かごしま森林ナビ 大隅','short':'森林ナビ 大隅','3d':True}}
 for d,t in TOWNS.items():
     h=open(os.path.join(ROOT,'app','index.html'),encoding='utf-8').read()
     h=h.replace('<title>きんこう森林ナビ</title>',f"<title>{t['title']}</title>",1)
