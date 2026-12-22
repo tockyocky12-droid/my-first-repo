@@ -1,5 +1,5 @@
 // 錦江町 地番メモ：オフラインでも開けるようにするための仕組み
-const VER='v1';
+const VER='v2';
 const SHELL='shell-'+VER, DATA='data-v1', TILES='tiles-v1';
 const SHELL_FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',

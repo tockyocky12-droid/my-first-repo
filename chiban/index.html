@@ -133,6 +133,7 @@ textarea{width:100%;min-height:72px;max-height:28vh;font:inherit;padding:8px;bor
 .leaflet-tooltip.mlabel.hid,.lz-low .leaflet-tooltip.mlabel,.lb-off .leaflet-tooltip.mlabel{visibility:hidden}
 .lbtn{font:inherit;font-size:12px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap}
 .lbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.disc{padding:4px max(14px,env(safe-area-inset-right,0px)) 4px max(14px,env(safe-area-inset-left,0px));background:var(--panel);font-size:11px;line-height:1.4;color:var(--muted)}
 #install{font:inherit;font-size:13px;padding:8px 12px;border-radius:8px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;white-space:nowrap}
 </style>
 </head>
@@ -145,6 +146,7 @@ textarea{width:100%;min-height:72px;max-height:28vh;font:inherit;padding:8px;bor
     <button id="bm-photo" aria-pressed="false">写真</button>
   </div>
 </header>
+<div class="disc">個人が作成した非公式の試作です。県・町の公式のものではなく、境界や権利を確定するものではありません。</div>
 <form id="search" autocomplete="off">
   <input id="q" type="search" placeholder="地番で探す（例：1234-5）" aria-label="地番で探す">
   <button type="submit">検索</button>
